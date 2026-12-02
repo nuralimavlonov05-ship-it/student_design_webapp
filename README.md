@@ -53,6 +53,13 @@ Bu `../student_design_webapp/designs.json` ni qayta yozadi.
 5. Botni qayta ishga tushiring — Taqdimot dizayn
    qadamida «🎨 Web App orqali tanlash» tugmasi paydo bo'ladi
 
+Bot username o'zgarsa, `app.js` ichidagi `BOT_USERNAME` qiymatini ham yangi
+username bilan yangilang va GitHub Pages'ga qayta push qiling.
+
+> Muhim: `index.html` Telegram Web App SDK'ni yuklashi kerak. Aks holda
+> galereya ko'rinishi mumkin, lekin tanlangan dizayn `sendData()` orqali botga
+> qaytmaydi.
+
 ## Telegram'dan tashqarida
 
 Bot'ga o'rnatilmagan (to'g'ri URL orqali ochilmagan)

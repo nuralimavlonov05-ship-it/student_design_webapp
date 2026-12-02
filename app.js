@@ -200,7 +200,7 @@ Ishlash tartibi:
     }
   }
 
-  var BOT_USERNAME = "Student_student_ai_bot";
+  var BOT_USERNAME = "TalabaAIBot";
 
   // --- Zaxira yo'l (deep-link) ---
   // Telegram WebView ba'zi holatlarda sendData'ni qabul qilmaydi
